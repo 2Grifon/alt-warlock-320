@@ -6,7 +6,7 @@
 1. Установите модуль Laaru Compendium (`laaru-dnd5-hw`, от 4.13.2). Он распространяется автором: https://boosty.to/laaru
 2. В Foundry откройте Add-on Modules → Install Module и вставьте в поле Manifest URL:
 
-       https://github.com/2Grifon/alt-warlock-320/releases/latest/download/module.json
+       https://raw.githubusercontent.com/2Grifon/alt-warlock-320/main/module.json
 
 3. Согласитесь на установку libWrapper, если его ещё нет.
 4. Включите в мире все три модуля.
